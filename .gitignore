@@ -1,0 +1,30 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+.env
+
+# Large files / Data
+*.mp4
+*.pdf
+*.srt
+*.txt
+!requirements.txt
+!code_review_report.md
+!README.md
+
+# Windows
+Thumbs.db
+desktop.ini
+
+# Project specific
+case002-2-generate-str-tool/venv/
+case002mini-marge-script-tool/venv/
+case002-2-generate-str-tool/output/
+case002mini-marge-script-tool/output/
+case002mini-marge-script-tool/input/
+case002-2-generate-str-tool/input/
+example/

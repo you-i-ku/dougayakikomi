@@ -1,0 +1,9 @@
+streamlit
+faster-whisper
+pyannote.audio==3.1.1
+demucs
+google-genai
+imageio-ffmpeg
+playwright
+jinja2
+inaSpeechSegmenter
